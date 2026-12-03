@@ -5714,4 +5714,28 @@ DESCRIPTION:默认部门 | 优才-具身算法研究员 | 固定场次 · 2
 LOCATION:https://agirobot.feishu.cn/hire/short_url/mXKzzxCxZ58
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:event-263@autumn-recruitment
+DTSTAMP:20261203T125622Z
+DTSTART:20261209T030000Z
+DTEND:20261209T040000Z
+SUMMARY:一面 · 字节跳动 · AI策略产品经理（抖音AI产品人
+ 才校招） - 抖音
+TRANSP:OPAQUE
+DESCRIPTION:抖音 | AI策略产品经理（抖音AI产品人才校招） -
+  抖音 | 固定场次 · 2026-12-09 11:00 · 时长待确认 | 时长未
+ 确认，日历暂占 60 分钟 | 职位 ID A03264。北京，产品类，
+ 2027 届校园招聘，抖音 AI 产品人才专项。 | 业务已通过
+ 简历评估，HR 从人才库主动联系。飞书视频面试，提前 1
+ 0 分钟调试设备。考察通用业务问题、过往项目经历、文
+ 化适配与软性素质。
+LOCATION:https://t.zijieimg.com/IpJnmrVXRO4/
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:一面 · 字节跳动 · AI策略产品经理（抖音AI产品
+ 人才校招） - 抖音
+END:VALARM
+END:VEVENT
 END:VCALENDAR
