@@ -290,6 +290,61 @@ DESCRIPTION:截止 · AI测评 · 同花顺 · 多模态大模型算法工
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:event-264@autumn-recruitment
+DTSTAMP:20261204T110845Z
+DTSTART:20261206T120000Z
+DTEND:20261206T120100Z
+SUMMARY:截止 · 待办 · 拼多多 · 大模型算法工程师【2027届
+ 云弧计划】
+TRANSP:TRANSPARENT
+DESCRIPTION:云弧计划 | 大模型算法工程师【2027届云弧计划
+ 】 | 截止 2026-12-06 20:00 · 尚未安排作答时段 · 作答时长
+ 待确认 | 校招项目：云弧计划；志愿一；当前应聘职位
+ ；官网状态：待处理；简历评估尚未结束，可修改投递
+ 岗位。 个性测评：已确认参加，具体作答时间待定；有
+ 效期至2026-07-17 17:33，技术专业笔试另行通知。 | 完成论
+ 文成果问卷，无论文也需填写。若论文成果或实习经历
+ 有更新，同期将最新版简历发送对接 HR。
+LOCATION:https://mms.pinduoduo.com/other/questionnaire?surveyId=66991134708
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:截止 · 待办 · 拼多多 · 大模型算法工程师【202
+ 7届云弧计划】
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:event-265@autumn-recruitment
+DTSTAMP:20261211T113030Z
+DTSTART:20261216T155900Z
+DTEND:20261216T160000Z
+SUMMARY:截止 · 待办 · 深信服 · 深信服校招-AI工程师（X-ST
+ AR人才专项计划）
+TRANSP:TRANSPARENT
+DESCRIPTION:研发体系 | 深信服校招-AI工程师（X-STAR人才专项
+ 计划） | 截止 2026-12-16 23:59 · 尚未安排作答时段 · 作答
+ 时长待确认 | 深信服科技27届[X-STAR]顶尖人才计划；已进
+ 入线上单人面试环节。具体技术岗位与业务部门待补充
+ 。\n\n【录用意向书更新（2026-10-20核验）】\n落款2026-10-19
+ 的《X-STAR录用意向书》确认通过所有轮次面试；官方职
+ 位：深信服校招-AI工程师；所属单位：深信服科技；入
+ 职部门：研发体系；项目：X-STAR人才专项计划。工作城
+ 市候选为深圳、北京、长沙、成都，正式OFFER时确认；“
+ 80 | 深信服口头谈薪反馈截止：向HR给出意向反馈。方案
+ 无谈薪空间；需先确定反馈口径。详见 data/knowledge/深信
+ 服-[X-STAR]顶尖人才计划（本-硕）/offer-口头谈薪-2026-12-11.
+ md\n2026-12-12 深信服录用通知邮件：签约考虑截止 12-16 24:0
+ 0，逾期 offer 撤销。
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:截止 · 待办 · 深信服 · 深信服校招-AI工程师（
+ X-STAR人才专项计划）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:event-36@autumn-recruitment
 DTSTAMP:20260714T070216Z
 DTSTART:20260715T070000Z
@@ -5736,6 +5791,25 @@ TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:一面 · 字节跳动 · AI策略产品经理（抖音AI产品
  人才校招） - 抖音
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:strategy-120-reply_by@autumn-recruitment
+DTSTAMP:20261212T152449Z
+DTSTART:20261215T160000Z
+DTEND:20261215T161500Z
+SUMMARY:Offer答复期限 · 深信服 · 深信服校招-AI工程师（X-S
+ TAR人才专项计划）
+TRANSP:OPAQUE
+DESCRIPTION:研发体系 | 深信服校招-AI工程师（X-STAR人才专项
+ 计划） | 固定场次 · 2026-12-16 00:00 · 15 分钟 | 详情见本
+ 地收入与跟进记录
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Offer答复期限 · 深信服 · 深信服校招-AI工程师
+ （X-STAR人才专项计划）
 END:VALARM
 END:VEVENT
 END:VCALENDAR
