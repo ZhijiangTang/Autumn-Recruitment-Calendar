@@ -185,7 +185,7 @@ DESCRIPTION:媒体与体验技术研究院 | AI模型研究员-多模态大
  设定的完成目标。 用户确认已完成；明确无需复盘。
 LOCATION:https://eztest.org/exam/session/188050/cn/#/login?permit=ATA_14656
  28037783552&auto_login=2
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-169@autumn-recruitment
@@ -5457,12 +5457,7 @@ DESCRIPTION:媒体与体验技术研究院 | AI模型研究员-多模态大
  可能连面多轮，但未收到后续轮次单独通知，不预建二
  面/主管面事件。\n邀约原文要点存档：data/knowledge/华为-A
  I模型研究员-多模态大模型/invite-一面-2026-11-12.md
-STATUS:CONFIRMED
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:一面 · 华为 · AI模型研究员-多模态大模型
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-252@autumn-recruitment
