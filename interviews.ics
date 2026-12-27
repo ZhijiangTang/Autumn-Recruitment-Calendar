@@ -818,7 +818,7 @@ DESCRIPTION:B-UP 人才计划 | 【B-UP】搜索算法工程师（大语言
  未排期。
 LOCATION:https://interview.nowcoder.com/interview/31958441/interviewee?code
  =MQBLQdDz
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-59@autumn-recruitment
@@ -4569,7 +4569,7 @@ DESCRIPTION:默认部门 | 北京-智能体算法工程师 | 固定场次
  法工程师/review.md；event_id: 213。
 LOCATION:https://infoflow.baidu.com/meeting/invite?id=7dce2f8dd4e1c1b48918e
  8c0ddec73e7
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-211@autumn-recruitment
@@ -4936,7 +4936,7 @@ DESCRIPTION:B-UP 人才计划 | 【B-UP】搜索算法工程师（大语言
  岗位私有知识库；未确认后续轮次安排。
 LOCATION:https://interview.nowcoder.com/interview/15867800/interviewee?code
  =yxeT06p9
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-225@autumn-recruitment
@@ -4960,7 +4960,7 @@ DESCRIPTION:默认部门 | 优才-具身算法研究员 | 固定场次 · 2
  。复盘和原始转写已保存至对应knowledge_path；本轮确认团
  队为中央研究院基模组。
 LOCATION:https://agirobot.feishu.cn/hire/short_url/CMYG8IQ63Zk
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-233@autumn-recruitment
@@ -5003,7 +5003,7 @@ DESCRIPTION:默认部门 | 北京-智能体算法工程师 | 固定场次
  主。
 LOCATION:https://infoflow.baidu.com/meeting/invite?id=9058e80892fadc83c4e2e
  d96d531e3ec
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-234@autumn-recruitment
@@ -5091,7 +5091,7 @@ DESCRIPTION:B-UP 人才计划 | 【B-UP】搜索算法工程师（大语言
  个性化相关工作；个人具体分工仍待确认。
 LOCATION:https://interview.nowcoder.com/interview/19221623/interviewee?code
  =uSaWmaQL
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-246@autumn-recruitment
@@ -5186,7 +5186,7 @@ DESCRIPTION:默认部门 | 北京-智能体算法工程师 | 固定场次
  知时长。
 LOCATION:https://infoflow.baidu.com/meeting/invite?id=c0dbbca0e0db838db73ed
  834fc73dce8
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-241@autumn-recruitment
@@ -5408,7 +5408,7 @@ DESCRIPTION:算法-大模型 | 【2027校招】Agent 应用算法工程师-
  ependent_validation 2→3；新增 resource_question_deflection。\n转写
  仅用于个人复盘，遵守面试保密要求。
 LOCATION:https://xhslink.com/m/2pZIEOjhi5d
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-253@autumn-recruitment
@@ -5552,7 +5552,7 @@ DESCRIPTION:算法-大模型 | 【2027校招】Agent 应用算法工程师-
  小Agent循环复习卡并更新评测/实验设计、rubric独立验收
  及Caption切分旧卡；未按结尾客套判通过。
 LOCATION:https://xhslink.com/m/9wKfqaVGpA3
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-257@autumn-recruitment
@@ -5762,7 +5762,7 @@ DESCRIPTION:默认部门 | 优才-具身算法研究员 | 固定场次 · 2
  史。\n\n2026-11-26 用户提供本场面试转写，已参加并完成
  。官方结果待通知，复盘见本投递的知识库。
 LOCATION:https://agirobot.feishu.cn/hire/short_url/mXKzzxCxZ58
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:event-263@autumn-recruitment
@@ -5778,15 +5778,10 @@ DESCRIPTION:抖音 | AI策略产品经理（抖音AI产品人才校招） -
  2027 届校园招聘，抖音 AI 产品人才专项。 | 业务已通过
  简历评估，HR 从人才库主动联系。飞书视频面试，提前 1
  0 分钟调试设备。考察通用业务问题、过往项目经历、文
- 化适配与软性素质。
+ 化适配与软性素质。\n2026-12-28 用户确认：主动拒绝该场
+ 面试，流程终止（本人放弃，非公司拒绝）。
 LOCATION:https://t.zijieimg.com/IpJnmrVXRO4/
-STATUS:CONFIRMED
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:一面 · 字节跳动 · AI策略产品经理（抖音AI产品
- 人才校招） - 抖音
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:strategy-120-reply_by@autumn-recruitment
